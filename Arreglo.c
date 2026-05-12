@@ -5,11 +5,11 @@ int main()
     int *ptr;
 
     ptr = &arr[0];
-
+    // impresion de arreglo con punteros
 for (int i = 0; i < 5; i++)
 {
-    printf("arr[%d] = %d ", i, arr[i]);
-    ptr = &arr[i];
-    printf("%d\n ", *ptr); 
+    printf("arr[%d] = %d\t", i, arr[i]);
+   //ptr = &arr[i];
+    printf("%d\n ", *(ptr+1)); 
 }
 }
