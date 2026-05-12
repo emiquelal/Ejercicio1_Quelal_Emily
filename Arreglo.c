@@ -1,13 +1,15 @@
 #include <stdio.h>
+int main() 
+{
+    int arr[] = {2, 4, 6, 8, 10}; 
+    int *ptr;
 
-int main() {
-    int arr[] = {2, 4, 6, 8, 19};  // Declaramos e inicializamos el arreglo
-    int length = sizeof(arr) / sizeof(arr[0]);  // Calculamos el tamaño del arreglo
+    ptr = &arr[0];
 
-    // Imprimimos el arreglo
-    for (int i = 0; i < length; i++) {
-        printf("%d ", arr[i]);  // Imprime cada elemento del arreglo
-    }
-
-    return 0;
+for (int i = 0; i < 5; i++)
+{
+    printf("arr[%d] = %d ", i, arr[i]);
+    ptr = &arr[i];
+    printf("%d\n ", *ptr); 
+}
 }
